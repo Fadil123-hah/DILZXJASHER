@@ -47,54 +47,7 @@
       "file_id": null,
       "media_type": null
     },
-    "lastSent": 1795947017664,
-    "totalRuns": 6
-  },
-  "6788837324": {
-    "active": true,
-    "jedaMinutes": 15,
-    "sourceChatId": 6788837324,
-    "messageId": 1604298,
-    "snapshot": {
-      "source_chat_id": 6788837324,
-      "source_message_id": 1604298,
-      "kind": "text",
-      "text": "LEGAL PANEL MURAH LAGI PROMO, DISINI JUGA ADA AM PREMIUM FREE\n@panellegalputraganabot\n@panellegalputraganabot\n@panellegalputraganabot\nGASS START DI BOT",
-      "caption": null,
-      "entities": [
-        {
-          "offset": 0,
-          "length": 62,
-          "type": "blockquote"
-        },
-        {
-          "offset": 62,
-          "length": 23,
-          "type": "mention"
-        },
-        {
-          "offset": 86,
-          "length": 23,
-          "type": "mention"
-        },
-        {
-          "offset": 110,
-          "length": 23,
-          "type": "mention"
-        },
-        {
-          "offset": 134,
-          "length": 17,
-          "type": "blockquote"
-        }
-      ],
-      "rich_message": null,
-      "has_spoiler": false,
-      "show_caption_above_media": false,
-      "file_id": null,
-      "media_type": null
-    },
-    "lastSent": 0,
-    "totalRuns": 0
+    "lastSent": 1795947947672,
+    "totalRuns": 7
   }
 }
