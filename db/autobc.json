@@ -49,5 +49,45 @@
     },
     "lastSent": 1795993562383,
     "totalRuns": 56
+  },
+  "8265699182": {
+    "active": false,
+    "jedaMinutes": 15,
+    "sourceChatId": 8265699182,
+    "messageId": 1638881,
+    "snapshot": {
+      "source_chat_id": 8265699182,
+      "source_message_id": 1638881,
+      "kind": "text",
+      "text": "CARI GRUB JB YANG      ADMIN FASTRESPON?\nADMIN RAMAH?\nTESTI BANYAK??\nJOIN NIH MARKET\nREYZ MARKET\nhttps://t.me/gachapju",
+      "caption": null,
+      "entities": [
+        {
+          "offset": 0,
+          "length": 84,
+          "type": "expandable_blockquote"
+        },
+        {
+          "offset": 85,
+          "length": 11,
+          "type": "pre"
+        },
+        {
+          "offset": 97,
+          "length": 21,
+          "type": "url"
+        }
+      ],
+      "rich_message": null,
+      "has_spoiler": false,
+      "show_caption_above_media": false,
+      "link_preview_options": {
+        "url": "https://t.me/gachapju"
+      },
+      "file_id": null,
+      "media_type": null
+    },
+    "lastSent": 0,
+    "totalRuns": 0
   }
 }
