@@ -51,8 +51,8 @@
     "totalRuns": 56
   },
   "8265699182": {
-    "active": false,
-    "jedaMinutes": 15,
+    "active": true,
+    "jedaMinutes": 1,
     "sourceChatId": 8265699182,
     "messageId": 1638881,
     "snapshot": {
