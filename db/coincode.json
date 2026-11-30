@@ -36,5 +36,14 @@
     "at": 1795983082887,
     "auto": true,
     "expireAt": 1796069482887
+  },
+  "wzcoptsfasfr": {
+    "amount": 100,
+    "maxClaim": 70,
+    "claimedBy": [],
+    "expired": false,
+    "at": 1795997483009,
+    "auto": true,
+    "expireAt": 1796083883009
   }
 }
