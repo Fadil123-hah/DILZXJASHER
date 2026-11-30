@@ -72,5 +72,14 @@
     "at": 1796040682888,
     "auto": true,
     "expireAt": 1796127082888
+  },
+  "wzcoqtn3d3dd": {
+    "amount": 10,
+    "maxClaim": 70,
+    "claimedBy": [],
+    "expired": false,
+    "at": 1796055082890,
+    "auto": true,
+    "expireAt": 1796141482890
   }
 }
