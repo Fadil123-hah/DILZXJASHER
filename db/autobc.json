@@ -49,5 +49,35 @@
     },
     "lastSent": 1796134091947,
     "totalRuns": 192
+  },
+  "7646972959": {
+    "active": true,
+    "jedaMinutes": 15,
+    "sourceChatId": 7646972959,
+    "messageId": 1718849,
+    "snapshot": {
+      "source_chat_id": 7646972959,
+      "source_message_id": 1718849,
+      "kind": "text",
+      "text": "INFO ROLE ADP MURMER ANTI PT2 KLO MOKAD, DIURUS 100℅, PRIVATE, MEMBER DIKIT. ADA? PV: t.me/RyzenSukaTuru CARI YG SERIUS DI URUS KALO GA DIURUS GA USH NGECHAT.",
+      "caption": null,
+      "entities": [
+        {
+          "offset": 86,
+          "length": 18,
+          "type": "url"
+        }
+      ],
+      "rich_message": null,
+      "has_spoiler": false,
+      "show_caption_above_media": false,
+      "link_preview_options": {
+        "url": "http://t.me/RyzenSukaTuru"
+      },
+      "file_id": null,
+      "media_type": null
+    },
+    "lastSent": 0,
+    "totalRuns": 0
   }
 }
