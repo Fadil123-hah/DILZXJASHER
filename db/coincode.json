@@ -95,7 +95,7 @@
     "amount": 30,
     "maxClaim": 70,
     "claimedBy": [],
-    "expired": false,
+    "expired": true,
     "at": 1796083882888,
     "auto": true,
     "expireAt": 1796170282888
@@ -144,5 +144,14 @@
     "at": 1796155882892,
     "auto": true,
     "expireAt": 1796242282892
+  },
+  "wzco793dspvc": {
+    "amount": 100,
+    "maxClaim": 70,
+    "claimedBy": [],
+    "expired": false,
+    "at": 1796170282893,
+    "auto": true,
+    "expireAt": 1796256682893
   }
 }
