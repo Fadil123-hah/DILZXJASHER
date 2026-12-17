@@ -436,5 +436,96 @@
     },
     "lastSent": 1797515364812,
     "totalRuns": 22
+  },
+  "8198467983": {
+    "active": true,
+    "jedaMinutes": 15,
+    "sourceChatId": 8198467983,
+    "messageId": 1765756,
+    "snapshot": {
+      "source_chat_id": 8198467983,
+      "source_message_id": 1765756,
+      "kind": "text",
+      "text": "NYARI SC MURAH? 🤔\nBUY AJA DI BOT INI HARGA SC MULAI DARI 1K 💰\n\nBOT ORDER LAYANAN DIGITAL BY ZYXXENN OFFICIAL 🤖✨\n\nLAYANAN YANG ADA:\n📜 BUY SCRIPT ( MULAI DARI 1.000 )\n🤖 BUY UBOT ( MULAI DARI 1.000 )\n⚙️ BUY PANEL / AKSES PANEL ( MULAI DARI 1.000 )\n👑 ADMIN CHANNEL ( MULAI DARI 3.000 )\n🔗 BUY AKSES BOT JASHARE ( MULAI DARI 5.000 )\n\nBOT LAYANAN DIGITAL\n@ZyxxennOffcLayananDigital_bot\n@ZyxxennOffcLayananDigital_bot\n@ZyxxennOffcLayananDigital_bot\n\nYUK ORDER HARGA MURAH SC MULAI DARI 1K 💸\n\nBOT LAYANAN DIGITAL\n@ZyxxennOffcLayananDigital_bot\n@ZyxxennOffcLayananDigital_bot\n@ZyxxennOffcLayananDigital_bot\n\nYUK LANGSUNG ORDER HARGA MULAI DARI 1K 🚀\n\nBOT LAYANAN DIGITAL\n@ZyxxennOffcLayananDigital_bot\n@ZyxxennOffcLayananDigital_bot\n@ZyxxennOffcLayananDigital_bot\n\nBOT BUY SC MURAH MERIAH 🛒\n\nCH : @ZyxxennOffc1\nOwner : @ZyxxennOfficial",
+      "caption": null,
+      "entities": [
+        {
+          "offset": 355,
+          "length": 30,
+          "type": "text_link",
+          "url": "https://t.me/ZyxxennOffcLayananDigital_bot"
+        },
+        {
+          "offset": 386,
+          "length": 30,
+          "type": "text_link",
+          "url": "https://t.me/ZyxxennOffcLayananDigital_bot"
+        },
+        {
+          "offset": 417,
+          "length": 30,
+          "type": "text_link",
+          "url": "https://t.me/ZyxxennOffcLayananDigital_bot"
+        },
+        {
+          "offset": 512,
+          "length": 30,
+          "type": "text_link",
+          "url": "https://t.me/ZyxxennOffcLayananDigital_bot"
+        },
+        {
+          "offset": 543,
+          "length": 30,
+          "type": "text_link",
+          "url": "https://t.me/ZyxxennOffcLayananDigital_bot"
+        },
+        {
+          "offset": 574,
+          "length": 30,
+          "type": "text_link",
+          "url": "https://t.me/ZyxxennOffcLayananDigital_bot"
+        },
+        {
+          "offset": 669,
+          "length": 30,
+          "type": "text_link",
+          "url": "https://t.me/ZyxxennOffcLayananDigital_bot"
+        },
+        {
+          "offset": 700,
+          "length": 30,
+          "type": "text_link",
+          "url": "https://t.me/ZyxxennOffcLayananDigital_bot"
+        },
+        {
+          "offset": 731,
+          "length": 30,
+          "type": "text_link",
+          "url": "https://t.me/ZyxxennOffcLayananDigital_bot"
+        },
+        {
+          "offset": 796,
+          "length": 13,
+          "type": "text_link",
+          "url": "https://t.me/ZyxxennOffc1"
+        },
+        {
+          "offset": 818,
+          "length": 16,
+          "type": "text_link",
+          "url": "https://t.me/ZyxxennOfficial"
+        }
+      ],
+      "rich_message": null,
+      "has_spoiler": false,
+      "show_caption_above_media": false,
+      "link_preview_options": {
+        "is_disabled": true
+      },
+      "file_id": null,
+      "media_type": null
+    },
+    "lastSent": 0,
+    "totalRuns": 0
   }
 }
