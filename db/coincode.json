@@ -2,7 +2,9 @@
   "wzcolmmbenln": {
     "amount": 30,
     "maxClaim": 70,
-    "claimedBy": [],
+    "claimedBy": [
+      7911215243
+    ],
     "expired": false,
     "at": 1797482458995,
     "auto": true,
@@ -11,7 +13,9 @@
   "wzcovceqap57": {
     "amount": 100,
     "maxClaim": 70,
-    "claimedBy": [],
+    "claimedBy": [
+      7911215243
+    ],
     "expired": false,
     "at": 1797496859007,
     "auto": true,
