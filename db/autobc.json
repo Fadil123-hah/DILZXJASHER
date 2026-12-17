@@ -1,53 +1,440 @@
 {
-  "7986300382": {
+  "2020687005": {
     "active": true,
     "jedaMinutes": 15,
-    "sourceChatId": 7986300382,
-    "messageId": 1601404,
+    "sourceChatId": 2020687005,
+    "messageId": 1767337,
     "snapshot": {
-      "source_chat_id": 7986300382,
-      "source_message_id": 1601404,
-      "kind": "text",
-      "text": "CARI GRUB JB YANG      ADMIN FASTRESPON?\nADMIN RAMAH?\nTESTI BANYAK??\nJOIN NIH MARKET\nRYUUKA MARKET\n\nhttps://t.me/marketkamisakiryuuka\n\nCHANNEL STOK RYUUKA GA DAUN IJO\n\nhttps://t.me/rexztesti",
+      "source_chat_id": 2020687005,
+      "source_message_id": 1767337,
+      "kind": "rich",
+      "text": null,
       "caption": null,
-      "entities": [
-        {
-          "offset": 0,
-          "length": 84,
-          "type": "expandable_blockquote"
-        },
-        {
-          "offset": 85,
-          "length": 13,
-          "type": "blockquote"
-        },
-        {
-          "offset": 100,
-          "length": 33,
-          "type": "url"
-        },
-        {
-          "offset": 135,
-          "length": 31,
-          "type": "blockquote"
-        },
-        {
-          "offset": 168,
-          "length": 22,
-          "type": "url"
-        }
-      ],
-      "rich_message": null,
+      "rich_message": {
+        "blocks": [
+          {
+            "type": "slideshow",
+            "blocks": [
+              {
+                "type": "photo",
+                "photo": [
+                  {
+                    "file_id": "AgACAgQAAxUAAWsjm_l1vRthiqzhVc6EBcbvLpluAAJ5EGsb0twkUUX1m1StIE12AQADAgADcwADPQQ",
+                    "file_unique_id": "AQADeRBrG9LcJFF4",
+                    "file_size": 2483,
+                    "width": 90,
+                    "height": 90
+                  },
+                  {
+                    "file_id": "AgACAgQAAxUAAWsjm_l1vRthiqzhVc6EBcbvLpluAAJ5EGsb0twkUUX1m1StIE12AQADAgADbQADPQQ",
+                    "file_unique_id": "AQADeRBrG9LcJFFy",
+                    "file_size": 30196,
+                    "width": 320,
+                    "height": 320
+                  },
+                  {
+                    "file_id": "AgACAgQAAxUAAWsjm_l1vRthiqzhVc6EBcbvLpluAAJ5EGsb0twkUUX1m1StIE12AQADAgADeAADPQQ",
+                    "file_unique_id": "AQADeRBrG9LcJFF9",
+                    "file_size": 83086,
+                    "width": 640,
+                    "height": 640
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              {
+                "type": "custom_emoji",
+                "custom_emoji_id": "5411301743738777449",
+                "alternative_text": "🤍"
+              },
+              " ",
+              {
+                "type": "bold",
+                "text": "DilzxMd User Bot"
+              },
+              " ",
+              {
+                "type": "custom_emoji",
+                "custom_emoji_id": "6041705726206808304",
+                "alternative_text": "🚀"
+              }
+            ],
+            "size": 1
+          },
+          {
+            "type": "paragraph",
+            "text": {
+              "type": "bold",
+              "text": "Buat jadi lebih menarik dan bebas berkarya, elegan dan simple!"
+            }
+          },
+          {
+            "type": "divider"
+          },
+          {
+            "type": "heading",
+            "text": [
+              {
+                "type": "custom_emoji",
+                "custom_emoji_id": "5438496463044752972",
+                "alternative_text": "⭐️"
+              },
+              " ",
+              {
+                "type": "bold",
+                "text": "Informasi Utama Ubot"
+              }
+            ],
+            "size": 3
+          },
+          {
+            "type": "table",
+            "cells": [
+              [
+                {
+                  "text": "Fitur / Aspek",
+                  "is_header": true,
+                  "align": "center",
+                  "valign": "middle"
+                },
+                {
+                  "text": "Detail Status",
+                  "is_header": true,
+                  "align": "center",
+                  "valign": "middle"
+                }
+              ],
+              [
+                {
+                  "text": "Jumlah Fitur",
+                  "align": "left",
+                  "valign": "middle"
+                },
+                {
+                  "text": [
+                    {
+                      "type": "bold",
+                      "text": "400+ Fitur"
+                    },
+                    " ",
+                    {
+                      "type": "custom_emoji",
+                      "custom_emoji_id": "5936067938955039275",
+                      "alternative_text": "✅"
+                    }
+                  ],
+                  "align": "left",
+                  "valign": "middle"
+                }
+              ],
+              [
+                {
+                  "text": "Keamanan",
+                  "align": "left",
+                  "valign": "middle"
+                },
+                {
+                  "text": [
+                    {
+                      "type": "bold",
+                      "text": "Session Aman, Aes 256"
+                    },
+                    " ",
+                    {
+                      "type": "custom_emoji",
+                      "custom_emoji_id": "5897604269141398480",
+                      "alternative_text": "🔐"
+                    }
+                  ],
+                  "align": "left",
+                  "valign": "middle"
+                }
+              ],
+              [
+                {
+                  "text": "Biaya",
+                  "align": "left",
+                  "valign": "middle"
+                },
+                {
+                  "text": [
+                    {
+                      "type": "bold",
+                      "text": "Gratis Tanpa Bayar"
+                    },
+                    " ",
+                    {
+                      "type": "custom_emoji",
+                      "custom_emoji_id": "5409048419211682843",
+                      "alternative_text": "💵"
+                    }
+                  ],
+                  "align": "left",
+                  "valign": "middle"
+                }
+              ],
+              [
+                {
+                  "text": "Auto Emoji",
+                  "align": "left",
+                  "valign": "middle"
+                },
+                {
+                  "text": [
+                    {
+                      "type": "bold",
+                      "text": "Prem"
+                    },
+                    " ",
+                    {
+                      "type": "custom_emoji",
+                      "custom_emoji_id": "5411301743738777449",
+                      "alternative_text": "🤍"
+                    }
+                  ],
+                  "align": "left",
+                  "valign": "middle"
+                }
+              ],
+              [
+                {
+                  "text": "Tampilan",
+                  "align": "left",
+                  "valign": "middle"
+                },
+                {
+                  "text": [
+                    {
+                      "type": "bold",
+                      "text": "Simple & Bisa Diatur"
+                    },
+                    " ",
+                    {
+                      "type": "custom_emoji",
+                      "custom_emoji_id": "5897604269141398480",
+                      "alternative_text": "🔐"
+                    }
+                  ],
+                  "align": "left",
+                  "valign": "middle"
+                }
+              ],
+              [
+                {
+                  "text": "Request Fitur",
+                  "align": "left",
+                  "valign": "middle"
+                },
+                {
+                  "text": [
+                    {
+                      "type": "bold",
+                      "text": "Bisa ke Owner"
+                    },
+                    " ",
+                    {
+                      "type": "custom_emoji",
+                      "custom_emoji_id": "4967667085606912536",
+                      "alternative_text": "👤"
+                    }
+                  ],
+                  "align": "left",
+                  "valign": "middle"
+                }
+              ]
+            ],
+            "is_bordered": true,
+            "is_striped": true
+          },
+          {
+            "type": "heading",
+            "text": [
+              {
+                "type": "custom_emoji",
+                "custom_emoji_id": "5931718859366075705",
+                "alternative_text": "📂"
+              },
+              " ",
+              {
+                "type": "bold",
+                "text": "Daftar Keunggulan"
+              }
+            ],
+            "size": 3
+          },
+          {
+            "type": "list",
+            "items": [
+              {
+                "label": "•",
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "text": [
+                      {
+                        "type": "bold",
+                        "text": "Tampilan Simple"
+                      },
+                      " dan elegan"
+                    ]
+                  }
+                ]
+              },
+              {
+                "label": "•",
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "text": [
+                      "Tampilan ",
+                      {
+                        "type": "bold",
+                        "text": "bisa diatur"
+                      },
+                      " sesuka hati"
+                    ]
+                  }
+                ]
+              },
+              {
+                "label": "•",
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "text": "Bisa berbutton maupun tidak berbutton"
+                  }
+                ]
+              },
+              {
+                "label": "•",
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "text": [
+                      "Fitur sangat ",
+                      {
+                        "type": "bold",
+                        "text": "lengkap"
+                      },
+                      " dan aman"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "blockquote",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": [
+                  {
+                    "type": "italic",
+                    "text": "Gunakan bot dengan bijak dan nikmati seluruh fitur premium secara gratis!"
+                  },
+                  " ",
+                  {
+                    "type": "custom_emoji",
+                    "custom_emoji_id": "5400289821253990206",
+                    "alternative_text": "📝"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              {
+                "type": "custom_emoji",
+                "custom_emoji_id": "5454113432284446338",
+                "alternative_text": "✉️"
+              },
+              " ",
+              {
+                "type": "bold",
+                "text": "Tautan Resmi"
+              }
+            ],
+            "size": 3
+          },
+          {
+            "type": "list",
+            "items": [
+              {
+                "label": "1.",
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "text": [
+                      "Bot Telegram: ",
+                      {
+                        "type": "mention",
+                        "text": {
+                          "type": "bold",
+                          "text": "@DilzxUserbot"
+                        },
+                        "username": "DilzxUserbot"
+                      }
+                    ]
+                  }
+                ],
+                "type": "1",
+                "value": 1
+              },
+              {
+                "label": "2.",
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "text": [
+                      "Owner Telegram: ",
+                      {
+                        "type": "mention",
+                        "text": {
+                          "type": "bold",
+                          "text": "@PavaeIDurov"
+                        },
+                        "username": "PavaeIDurov"
+                      }
+                    ]
+                  }
+                ],
+                "type": "1",
+                "value": 2
+              }
+            ]
+          },
+          {
+            "type": "footer",
+            "text": [
+              {
+                "type": "custom_emoji",
+                "custom_emoji_id": "5247208661314461569",
+                "alternative_text": "🙂‍↕️"
+              },
+              " Ubot By ",
+              {
+                "type": "mention",
+                "text": "@DilzxUserBot",
+                "username": "DilzxUserBot"
+              },
+              " V4"
+            ]
+          }
+        ]
+      },
       "has_spoiler": false,
       "show_caption_above_media": false,
-      "link_preview_options": {
-        "url": "https://t.me/marketkamisakiryuuka",
-        "prefer_small_media": true
-      },
       "file_id": null,
       "media_type": null
     },
-    "lastSent": 1796193797818,
-    "totalRuns": 248
+    "lastSent": 1797496434560,
+    "totalRuns": 1
   }
 }
