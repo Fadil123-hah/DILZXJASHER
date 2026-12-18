@@ -69,7 +69,9 @@
   "wzco4lgavubj": {
     "amount": 10,
     "maxClaim": 70,
-    "claimedBy": [],
+    "claimedBy": [
+      7227196489
+    ],
     "expired": false,
     "at": 1797583259007,
     "auto": true,
