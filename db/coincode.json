@@ -16,7 +16,7 @@
     "claimedBy": [
       7911215243
     ],
-    "expired": false,
+    "expired": true,
     "at": 1797496859007,
     "auto": true,
     "expireAt": 1797583259007
