@@ -43,7 +43,7 @@
     "amount": 20,
     "maxClaim": 70,
     "claimedBy": [],
-    "expired": false,
+    "expired": true,
     "at": 1797540059007,
     "auto": true,
     "expireAt": 1797626459007
