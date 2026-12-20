@@ -25,5 +25,14 @@
     "at": 1797773405850,
     "auto": true,
     "expireAt": 1797859805850
+  },
+  "wzconmem33eb": {
+    "amount": 50,
+    "maxClaim": 70,
+    "claimedBy": [],
+    "expired": false,
+    "at": 1797787805850,
+    "auto": true,
+    "expireAt": 1797874205850
   }
 }
