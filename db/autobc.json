@@ -1,12 +1,12 @@
 {
   "2020687005": {
     "active": true,
-    "jedaMinutes": 15,
+    "jedaMinutes": 30,
     "sourceChatId": 2020687005,
-    "messageId": 1767337,
+    "messageId": 1878807,
     "snapshot": {
       "source_chat_id": 2020687005,
-      "source_message_id": 1767337,
+      "source_message_id": 1878807,
       "kind": "rich",
       "text": null,
       "caption": null,
@@ -19,21 +19,21 @@
                 "type": "photo",
                 "photo": [
                   {
-                    "file_id": "AgACAgQAAxUAAWsjm_l1vRthiqzhVc6EBcbvLpluAAJ5EGsb0twkUUX1m1StIE12AQADAgADcwADPQQ",
+                    "file_id": "AgACAgQAAxUAAWsnaLJ0NmSIcId6VJ32vxE1eJXaAAJ5EGsb0twkUUX1m1StIE12AQADAgADcwADPQQ",
                     "file_unique_id": "AQADeRBrG9LcJFF4",
                     "file_size": 2483,
                     "width": 90,
                     "height": 90
                   },
                   {
-                    "file_id": "AgACAgQAAxUAAWsjm_l1vRthiqzhVc6EBcbvLpluAAJ5EGsb0twkUUX1m1StIE12AQADAgADbQADPQQ",
+                    "file_id": "AgACAgQAAxUAAWsnaLJ0NmSIcId6VJ32vxE1eJXaAAJ5EGsb0twkUUX1m1StIE12AQADAgADbQADPQQ",
                     "file_unique_id": "AQADeRBrG9LcJFFy",
                     "file_size": 30196,
                     "width": 320,
                     "height": 320
                   },
                   {
-                    "file_id": "AgACAgQAAxUAAWsjm_l1vRthiqzhVc6EBcbvLpluAAJ5EGsb0twkUUX1m1StIE12AQADAgADeAADPQQ",
+                    "file_id": "AgACAgQAAxUAAWsnaLJ0NmSIcId6VJ32vxE1eJXaAAJ5EGsb0twkUUX1m1StIE12AQADAgADeAADPQQ",
                     "file_unique_id": "AQADeRBrG9LcJFF9",
                     "file_size": 83086,
                     "width": 640,
@@ -434,7 +434,7 @@
       "file_id": null,
       "media_type": null
     },
-    "lastSent": 1797658676701,
-    "totalRuns": 181
+    "lastSent": 1797744840897,
+    "totalRuns": 1
   }
 }
