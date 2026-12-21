@@ -12,7 +12,7 @@
     "amount": 75,
     "maxClaim": 70,
     "claimedBy": [],
-    "expired": false,
+    "expired": true,
     "at": 1797759005850,
     "auto": true,
     "expireAt": 1797845405850
@@ -63,5 +63,14 @@
     "at": 1797831005851,
     "auto": true,
     "expireAt": 1797917405851
+  },
+  "wzcorc54ml5m": {
+    "amount": 30,
+    "maxClaim": 70,
+    "claimedBy": [],
+    "expired": false,
+    "at": 1797845405851,
+    "auto": true,
+    "expireAt": 1797931805851
   }
 }
