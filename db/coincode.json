@@ -45,5 +45,14 @@
     "at": 1797802205851,
     "auto": true,
     "expireAt": 1797888605851
+  },
+  "wzco54satyml": {
+    "amount": 100,
+    "maxClaim": 70,
+    "claimedBy": [],
+    "expired": false,
+    "at": 1797816605850,
+    "auto": true,
+    "expireAt": 1797903005850
   }
 }
