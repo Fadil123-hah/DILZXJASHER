@@ -41,7 +41,7 @@
     "claimedBy": [
       9089849631
     ],
-    "expired": false,
+    "expired": true,
     "at": 1797802205851,
     "auto": true,
     "expireAt": 1797888605851
@@ -90,5 +90,14 @@
     "at": 1797874205852,
     "auto": true,
     "expireAt": 1797960605852
+  },
+  "wzcodvmzlcda": {
+    "amount": 100,
+    "maxClaim": 70,
+    "claimedBy": [],
+    "expired": false,
+    "at": 1797888605852,
+    "auto": true,
+    "expireAt": 1797975005852
   }
 }
