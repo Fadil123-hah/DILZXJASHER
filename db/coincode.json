@@ -38,7 +38,9 @@
   "wzcogw3rt4ee": {
     "amount": 10,
     "maxClaim": 70,
-    "claimedBy": [],
+    "claimedBy": [
+      9089849631
+    ],
     "expired": false,
     "at": 1797802205851,
     "auto": true,
