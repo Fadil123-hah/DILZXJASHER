@@ -21,7 +21,7 @@
     "amount": 10,
     "maxClaim": 70,
     "claimedBy": [],
-    "expired": false,
+    "expired": true,
     "at": 1797773405850,
     "auto": true,
     "expireAt": 1797859805850
@@ -72,5 +72,14 @@
     "at": 1797845405851,
     "auto": true,
     "expireAt": 1797931805851
+  },
+  "wzco652vrxgm": {
+    "amount": 30,
+    "maxClaim": 70,
+    "claimedBy": [],
+    "expired": false,
+    "at": 1797859805851,
+    "auto": true,
+    "expireAt": 1797946205851
   }
 }
