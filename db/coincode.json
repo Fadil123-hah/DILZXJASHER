@@ -114,7 +114,9 @@
   "wzco443e89rz": {
     "amount": 30,
     "maxClaim": 70,
-    "claimedBy": [],
+    "claimedBy": [
+      1934374152
+    ],
     "expired": false,
     "at": 1797917405853,
     "auto": true,
