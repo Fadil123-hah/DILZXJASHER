@@ -95,7 +95,7 @@
     "amount": 100,
     "maxClaim": 70,
     "claimedBy": [],
-    "expired": false,
+    "expired": true,
     "at": 1797888605852,
     "auto": true,
     "expireAt": 1797975005852
@@ -149,5 +149,14 @@
     "at": 1797960605853,
     "auto": true,
     "expireAt": 1798047005853
+  },
+  "wzco2b6n7696": {
+    "amount": 100,
+    "maxClaim": 70,
+    "claimedBy": [],
+    "expired": false,
+    "at": 1797975005853,
+    "auto": true,
+    "expireAt": 1798061405853
   }
 }
