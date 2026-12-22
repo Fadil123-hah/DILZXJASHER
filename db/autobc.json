@@ -436,51 +436,5 @@
     },
     "lastSent": 1797978872184,
     "totalRuns": 131
-  },
-  "8443054505": {
-    "active": true,
-    "jedaMinutes": 15,
-    "sourceChatId": 8443054505,
-    "messageId": 2015150,
-    "snapshot": {
-      "source_chat_id": 8443054505,
-      "source_message_id": 2015150,
-      "kind": "text",
-      "text": "GACHA NOKOS, DI JAMIN DAPET NOKOS, KALO BERUNTUNG BISA DAPET META ONE, AGENT AI, SIARAN BISNIS\n\nhttps://t.me/+V1n9xp2Qgn9lNjhl\nhttps://t.me/+V1n9xp2Qgn9lNjhl\nhttps://t.me/+V1n9xp2Qgn9lNjhl",
-      "caption": null,
-      "entities": [
-        {
-          "offset": 0,
-          "length": 94,
-          "type": "blockquote"
-        },
-        {
-          "offset": 96,
-          "length": 30,
-          "type": "url"
-        },
-        {
-          "offset": 127,
-          "length": 30,
-          "type": "url"
-        },
-        {
-          "offset": 158,
-          "length": 30,
-          "type": "url"
-        }
-      ],
-      "rich_message": null,
-      "has_spoiler": false,
-      "show_caption_above_media": false,
-      "link_preview_options": {
-        "url": "https://t.me/+V1n9xp2Qgn9lNjhl",
-        "prefer_small_media": true
-      },
-      "file_id": null,
-      "media_type": null
-    },
-    "lastSent": 0,
-    "totalRuns": 0
   }
 }
