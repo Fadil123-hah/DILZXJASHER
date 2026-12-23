@@ -16,5 +16,14 @@
     "at": 1798024022872,
     "auto": true,
     "expireAt": 1798110422872
+  },
+  "wzco2g59mk35": {
+    "amount": 30,
+    "maxClaim": 70,
+    "claimedBy": [],
+    "expired": false,
+    "at": 1798038422726,
+    "auto": true,
+    "expireAt": 1798124822726
   }
 }
