@@ -106,7 +106,7 @@
     "claimedBy": [
       1934374152
     ],
-    "expired": false,
+    "expired": true,
     "at": 1797903005852,
     "auto": true,
     "expireAt": 1797989405852
@@ -158,5 +158,14 @@
     "at": 1797975005853,
     "auto": true,
     "expireAt": 1798061405853
+  },
+  "wzcomxss4trk": {
+    "amount": 75,
+    "maxClaim": 70,
+    "claimedBy": [],
+    "expired": false,
+    "at": 1797989405853,
+    "auto": true,
+    "expireAt": 1798075805853
   }
 }
