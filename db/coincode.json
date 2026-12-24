@@ -1,65 +1,11 @@
 {
-  "wzcoxxa6z83y": {
-    "amount": 10,
-    "maxClaim": 70,
-    "claimedBy": [],
-    "expired": true,
-    "at": 1798009622707,
-    "auto": true,
-    "expireAt": 1798096022707
-  },
-  "wzcouq7wrl9y": {
-    "amount": 100,
+  "wzcob3kl4ke3": {
+    "amount": 50,
     "maxClaim": 70,
     "claimedBy": [],
     "expired": false,
-    "at": 1798024022872,
+    "at": 1798111702777,
     "auto": true,
-    "expireAt": 1798110422872
-  },
-  "wzco2g59mk35": {
-    "amount": 30,
-    "maxClaim": 70,
-    "claimedBy": [],
-    "expired": false,
-    "at": 1798038422726,
-    "auto": true,
-    "expireAt": 1798124822726
-  },
-  "wzcor7lpcmu9": {
-    "amount": 20,
-    "maxClaim": 70,
-    "claimedBy": [],
-    "expired": false,
-    "at": 1798052822880,
-    "auto": true,
-    "expireAt": 1798139222880
-  },
-  "wzcofvjetkhr": {
-    "amount": 30,
-    "maxClaim": 70,
-    "claimedBy": [],
-    "expired": false,
-    "at": 1798067222798,
-    "auto": true,
-    "expireAt": 1798153622798
-  },
-  "wzcorqw3xnpf": {
-    "amount": 10,
-    "maxClaim": 70,
-    "claimedBy": [],
-    "expired": false,
-    "at": 1798081622799,
-    "auto": true,
-    "expireAt": 1798168022799
-  },
-  "wzcobuvg2ths": {
-    "amount": 10,
-    "maxClaim": 70,
-    "claimedBy": [],
-    "expired": false,
-    "at": 1798096022808,
-    "auto": true,
-    "expireAt": 1798182422808
+    "expireAt": 1798198102777
   }
 }
