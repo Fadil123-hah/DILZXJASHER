@@ -436,5 +436,436 @@
     },
     "lastSent": 1798092355295,
     "totalRuns": 8
+  },
+  "8793621751": {
+    "active": false,
+    "jedaMinutes": 15,
+    "sourceChatId": 8793621751,
+    "messageId": 2055849,
+    "snapshot": {
+      "source_chat_id": 8793621751,
+      "source_message_id": 2055849,
+      "kind": "rich",
+      "text": null,
+      "caption": null,
+      "rich_message": {
+        "blocks": [
+          {
+            "type": "heading",
+            "text": {
+              "type": "bold",
+              "text": {
+                "type": "marked",
+                "text": "🚀 XENPEDIA FREE BOT"
+              }
+            },
+            "size": 2
+          },
+          {
+            "type": "heading",
+            "text": "Semua GRATIS, Murid Cuma 15K 🔥",
+            "size": 3
+          },
+          {
+            "type": "table",
+            "cells": [
+              [
+                {
+                  "text": "📊 STATISTIK",
+                  "is_header": true,
+                  "align": "center",
+                  "valign": "middle"
+                },
+                {
+                  "text": "JUMLAH",
+                  "is_header": true,
+                  "align": "center",
+                  "valign": "middle"
+                }
+              ],
+              [
+                {
+                  "text": "Total User",
+                  "align": "left",
+                  "valign": "middle"
+                },
+                {
+                  "text": {
+                    "type": "bold",
+                    "text": {
+                      "type": "marked",
+                      "text": "-"
+                    }
+                  },
+                  "align": "left",
+                  "valign": "middle"
+                }
+              ],
+              [
+                {
+                  "text": "Userbot Aktif",
+                  "align": "left",
+                  "valign": "middle"
+                },
+                {
+                  "text": {
+                    "type": "bold",
+                    "text": {
+                      "type": "marked",
+                      "text": "AKTIF"
+                    }
+                  },
+                  "align": "left",
+                  "valign": "middle"
+                }
+              ],
+              [
+                {
+                  "text": "Online",
+                  "align": "left",
+                  "valign": "middle"
+                },
+                {
+                  "text": {
+                    "type": "bold",
+                    "text": {
+                      "type": "marked",
+                      "text": "-"
+                    }
+                  },
+                  "align": "left",
+                  "valign": "middle"
+                }
+              ],
+              [
+                {
+                  "text": "Grup Jashare",
+                  "align": "left",
+                  "valign": "middle"
+                },
+                {
+                  "text": "360+",
+                  "align": "left",
+                  "valign": "middle"
+                }
+              ]
+            ],
+            "is_bordered": true
+          },
+          {
+            "type": "divider"
+          },
+          {
+            "type": "list",
+            "items": [
+              {
+                "label": "•",
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "text": "Bot Jashare Free - 360+ grup aktif"
+                  }
+                ],
+                "has_checkbox": true,
+                "is_checked": true
+              },
+              {
+                "label": "•",
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "text": "Bot Userbot Free - tanpa sewa"
+                  }
+                ],
+                "has_checkbox": true,
+                "is_checked": true
+              },
+              {
+                "label": "•",
+                "blocks": [
+                  {
+                    "type": "paragraph",
+                    "text": "Bot Build APK Free - web to APK Flutter"
+                  }
+                ],
+                "has_checkbox": true,
+                "is_checked": true
+              }
+            ]
+          },
+          {
+            "type": "divider"
+          },
+          {
+            "type": "heading",
+            "text": {
+              "type": "bold",
+              "text": {
+                "type": "marked",
+                "text": "🎓 MURID ROMBAK SCRIPT"
+              }
+            },
+            "size": 2
+          },
+          {
+            "type": "heading",
+            "text": "Cuma 15K Dibimbing Sampai Bisa",
+            "size": 3
+          },
+          {
+            "type": "table",
+            "cells": [
+              [
+                {
+                  "text": "Layanan",
+                  "is_header": true,
+                  "align": "center",
+                  "valign": "middle"
+                },
+                {
+                  "text": "Harga",
+                  "is_header": true,
+                  "align": "center",
+                  "valign": "middle"
+                }
+              ],
+              [
+                {
+                  "text": "Jashare",
+                  "align": "left",
+                  "valign": "middle"
+                },
+                {
+                  "text": "FREE",
+                  "align": "left",
+                  "valign": "middle"
+                }
+              ],
+              [
+                {
+                  "text": "Userbot",
+                  "align": "left",
+                  "valign": "middle"
+                },
+                {
+                  "text": "FREE",
+                  "align": "left",
+                  "valign": "middle"
+                }
+              ],
+              [
+                {
+                  "text": "Build APK",
+                  "align": "left",
+                  "valign": "middle"
+                },
+                {
+                  "text": "FREE",
+                  "align": "left",
+                  "valign": "middle"
+                }
+              ],
+              [
+                {
+                  "text": "Murid Rombak",
+                  "align": "left",
+                  "valign": "middle"
+                },
+                {
+                  "text": "20K -> 15K",
+                  "align": "left",
+                  "valign": "middle"
+                }
+              ]
+            ],
+            "is_bordered": true
+          },
+          {
+            "type": "blockquote",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Slot terbatas, harga bisa naik kapan aja ⚠️"
+              }
+            ]
+          },
+          {
+            "type": "details",
+            "summary": {
+              "type": "bold",
+              "text": "🦅Kenapa Harus Gas Sekarang?"
+            },
+            "blocks": [
+              {
+                "type": "list",
+                "items": [
+                  {
+                    "label": "•",
+                    "blocks": [
+                      {
+                        "type": "paragraph",
+                        "text": "Semua fitur gratisnya beneran jalan"
+                      }
+                    ],
+                    "has_checkbox": true,
+                    "is_checked": true
+                  },
+                  {
+                    "label": "•",
+                    "blocks": [
+                      {
+                        "type": "paragraph",
+                        "text": [
+                          "Owner fast respon: ",
+                          {
+                            "type": "mention",
+                            "text": {
+                              "type": "bold",
+                              "text": {
+                                "type": "marked",
+                                "text": "@xenmawblonde"
+                              }
+                            },
+                            "username": "xenmawblonde"
+                          }
+                        ]
+                      }
+                    ],
+                    "has_checkbox": true,
+                    "is_checked": true
+                  },
+                  {
+                    "label": "•",
+                    "blocks": [
+                      {
+                        "type": "paragraph",
+                        "text": [
+                          "Brand terpercaya: ",
+                          {
+                            "type": "bold",
+                            "text": {
+                              "type": "marked",
+                              "text": "XenPedia"
+                            }
+                          }
+                        ]
+                      }
+                    ],
+                    "has_checkbox": true,
+                    "is_checked": true
+                  },
+                  {
+                    "label": "•",
+                    "blocks": [
+                      {
+                        "type": "paragraph",
+                        "text": "Tampilan bot paling kece, rich semua"
+                      }
+                    ],
+                    "has_checkbox": true,
+                    "is_checked": true
+                  },
+                  {
+                    "label": "•",
+                    "blocks": [
+                      {
+                        "type": "paragraph",
+                        "text": "Sekali bayar 15K, ilmunya selamanya+++"
+                      }
+                    ],
+                    "has_checkbox": true,
+                    "is_checked": true
+                  }
+                ]
+              },
+              {
+                "type": "heading",
+                "text": {
+                  "type": "bold",
+                  "text": {
+                    "type": "marked",
+                    "text": "👇 GAS LANGSUNG KE BOTNYA 👇"
+                  }
+                },
+                "size": 2
+              },
+              {
+                "type": "paragraph",
+                "text": [
+                  "Bot Jashare: ",
+                  {
+                    "type": "mention",
+                    "text": "@XenzPediaBot",
+                    "username": "XenzPediaBot"
+                  },
+                  "\nBot Build: ",
+                  {
+                    "type": "mention",
+                    "text": "@XenPedia_appBot",
+                    "username": "XenPedia_appBot"
+                  },
+                  "\nBot free ubot: ",
+                  {
+                    "type": "mention",
+                    "text": "@xen_ubot_premium_bot",
+                    "username": "xen_ubot_premium_bot"
+                  },
+                  "\nOwner: ",
+                  {
+                    "type": "mention",
+                    "text": {
+                      "type": "marked",
+                      "text": {
+                        "type": "bold",
+                        "text": "@xenmawblonde"
+                      }
+                    },
+                    "username": "xenmawblonde"
+                  },
+                  "\nBrand: ",
+                  {
+                    "type": "bold",
+                    "text": {
+                      "type": "marked",
+                      "text": "XenPedia"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "footer",
+                "text": [
+                  {
+                    "type": "marked",
+                    "text": {
+                      "type": "bold",
+                      "text": "XenPedia"
+                    }
+                  },
+                  " • by ",
+                  {
+                    "type": "mention",
+                    "text": {
+                      "type": "bold",
+                      "text": {
+                        "type": "marked",
+                        "text": "@xenmawblonde"
+                      }
+                    },
+                    "username": "xenmawblonde"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "has_spoiler": false,
+      "show_caption_above_media": false,
+      "file_id": null,
+      "media_type": null
+    },
+    "lastSent": 0,
+    "totalRuns": 0
   }
 }
