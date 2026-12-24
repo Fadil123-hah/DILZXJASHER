@@ -1,0 +1,55 @@
+{
+  "panel": [],
+  "script": [
+    {
+      "id": "SC-1780729153528",
+      "tipe": "script_file",
+      "nama": "Sc Ubot Vvip By Dilzx Via Panel",
+      "file_id": "BQACAgUAAxkDAAEBSTNqHRrGKQiS_QSsmL0VGGjL_ioZ1QACtx0AAphfwFRXCNG-HrzVUDsE",
+      "harga": 5000,
+      "stok": 5
+    }
+  ],
+  "ress_fullup": [
+    {
+      "id": "GB-1780728078216",
+      "tipe": "link_gb",
+      "kategori": "Aksed Groub",
+      "nama": "Akses Ceo @AotJasher_bot",
+      "link": "https://t.me/+fjuBadEXUlAyOTll",
+      "stok": 5,
+      "harga": 1000
+    }
+  ],
+  "akses_group": [
+    {
+      "id": "GB-1780728157804",
+      "tipe": "link_gb",
+      "kategori": "Akses Groub",
+      "nama": "Akses Ceo @AotJasher_bot",
+      "link": "https://t.me/+fjuBadEXUlAyOTll",
+      "stok": 5,
+      "harga": 1000
+    },
+    {
+      "id": "GB-1780728904251",
+      "tipe": "link_gb",
+      "kategori": "Akses Groub",
+      "nama": "Murlog Vvip",
+      "link": "https://t.me/+-PnagzEPdfliZjBl",
+      "stok": 5,
+      "harga": 1500
+    }
+  ],
+  "admin_ch": [
+    {
+      "id": "ACH-1781523649433",
+      "tipe": "admin_ch",
+      "nama": "Admin Channel @AotJasher",
+      "link": "https://t.me/aotjasher",
+      "channelId": "@aotjasher",
+      "stok": 4,
+      "harga": 2000
+    }
+  ]
+}
