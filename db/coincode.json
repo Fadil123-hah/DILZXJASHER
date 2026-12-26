@@ -13,7 +13,9 @@
   "wzconsprhjpk": {
     "amount": 50,
     "maxClaim": 70,
-    "claimedBy": [],
+    "claimedBy": [
+      8163760361
+    ],
     "expired": false,
     "at": 1798291608776,
     "auto": true,
