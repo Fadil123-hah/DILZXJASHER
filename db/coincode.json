@@ -1,20 +1,11 @@
 {
-  "wzco77745gdj": {
+  "wzcowt9nxs2s": {
     "amount": 50,
     "maxClaim": 70,
     "claimedBy": [],
     "expired": false,
-    "at": 1798133734177,
+    "at": 1798252016638,
     "auto": true,
-    "expireAt": 1798220134177
-  },
-  "wzcobczta8g5": {
-    "amount": 75,
-    "maxClaim": 70,
-    "claimedBy": [],
-    "expired": false,
-    "at": 1798148134195,
-    "auto": true,
-    "expireAt": 1798234534195
+    "expireAt": 1798338416638
   }
 }
