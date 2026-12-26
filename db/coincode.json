@@ -2,7 +2,9 @@
   "wzco8m4y7v2r": {
     "amount": 20,
     "maxClaim": 70,
-    "claimedBy": [],
+    "claimedBy": [
+      8163760361
+    ],
     "expired": false,
     "at": 1798290380332,
     "auto": true,
