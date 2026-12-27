@@ -5,7 +5,7 @@
     "claimedBy": [
       8163760361
     ],
-    "expired": false,
+    "expired": true,
     "at": 1798290380332,
     "auto": true,
     "expireAt": 1798376780332
@@ -17,7 +17,7 @@
       8163760361,
       1905244214
     ],
-    "expired": false,
+    "expired": true,
     "at": 1798291608776,
     "auto": true,
     "expireAt": 1798378008776
@@ -68,5 +68,14 @@
     "at": 1798363608786,
     "auto": true,
     "expireAt": 1798450008786
+  },
+  "wzcohznnec6d": {
+    "amount": 75,
+    "maxClaim": 70,
+    "claimedBy": [],
+    "expired": false,
+    "at": 1798378008784,
+    "auto": true,
+    "expireAt": 1798464408784
   }
 }
