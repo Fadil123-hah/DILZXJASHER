@@ -61,7 +61,9 @@
   "wzcozm7uwtxa": {
     "amount": 50,
     "maxClaim": 70,
-    "claimedBy": [],
+    "claimedBy": [
+      9047017919
+    ],
     "expired": false,
     "at": 1798363608786,
     "auto": true,
