@@ -73,7 +73,7 @@
     "amount": 75,
     "maxClaim": 70,
     "claimedBy": [],
-    "expired": false,
+    "expired": true,
     "at": 1798378008784,
     "auto": true,
     "expireAt": 1798464408784
@@ -122,5 +122,14 @@
     "at": 1798450008789,
     "auto": true,
     "expireAt": 1798536408789
+  },
+  "wzcolzmag66b": {
+    "amount": 75,
+    "maxClaim": 70,
+    "claimedBy": [],
+    "expired": false,
+    "at": 1798464408789,
+    "auto": true,
+    "expireAt": 1798550808789
   }
 }
