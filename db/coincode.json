@@ -64,7 +64,7 @@
     "claimedBy": [
       9047017919
     ],
-    "expired": false,
+    "expired": true,
     "at": 1798363608786,
     "auto": true,
     "expireAt": 1798450008786
@@ -113,5 +113,14 @@
     "at": 1798435608787,
     "auto": true,
     "expireAt": 1798522008787
+  },
+  "wzco5fuv97vs": {
+    "amount": 10,
+    "maxClaim": 70,
+    "claimedBy": [],
+    "expired": false,
+    "at": 1798450008789,
+    "auto": true,
+    "expireAt": 1798536408789
   }
 }
